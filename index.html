@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>DualSub for Crave — Privacy Policy / Politique de confidentialité</title>
+<style>body{font:16px/1.6 Arial,sans-serif;max-width:760px;margin:0 auto;padding:24px;color:#222}h1{font-size:24px}h2{font-size:19px;margin-top:28px}hr{margin:36px 0}</style>
+</head><body>
+<h1>DualSub for Crave — Privacy Policy</h1>
+<p><em>Last updated: December 4, 2026 · applies to version 1.0.11 and later</em></p>
+<p>DualSub for Crave is a browser extension that shows Crave's English and French subtitles together (and, on ICI TOU.TV, Tou.tv's French subtitles with a machine-translated English line) and adds a machine-translated subtitle line. It is an independent project and is <strong>not affiliated with, endorsed by, or connected to Crave, Bell Media or CBC/Radio-Canada</strong>.</p>
+<h2>What data is processed</h2>
+<ul>
+<li><strong>Subtitle text.</strong> To create the translated line (and to fill in an English or French line when the site does not provide one — on ICI TOU.TV, which has French subtitles only, the English line is always machine-translated), the extension sends the text of the subtitles of the video you are watching to the translation service in use:
+ <ul>
+ <li><strong>Google Translate</strong> (free public endpoint, translate.googleapis.com) — used by default when no Gemini key is entered;</li>
+ <li><strong>Microsoft Edge Translator</strong> (free public endpoint, edge.microsoft.com, operated by Microsoft) — used as a backup when Google Translate is unavailable;</li>
+ <li><strong>MyMemory</strong> (api.mymemory.translated.net, operated by Translated S.r.l.) — used only as a last backup when Google Translate and Microsoft Edge Translator are unavailable;</li>
+ <li><strong>Google Gemini</strong> (generativelanguage.googleapis.com) — used only if you enter your own Gemini API key.</li>
+ </ul>
+ When you tap a word to look it up, that word (and, with your own Gemini key, the subtitle line it appears in) is sent the same way. Only subtitle text, the source and target language are sent. The extension does not send your Crave or Tou.tv account details, viewing history, or any other page content. Each service processes the text under its own privacy policy and terms. On Gemini's free tier, Google may use submitted content to improve its products.</li>
+<li><strong>Your settings.</strong> Your Gemini API key (optional), your email for MyMemory (optional; sent to MyMemory only, to raise its free daily limit), and your chosen language are stored locally in the extension's storage on your device. The Crave and Tou.tv web pages cannot read them.</li>
+<li><strong>Translation cache and player settings.</strong> Translated lines and your player-panel settings (line positions, font size, timing offsets) are kept in your browser's local storage for the Crave or Tou.tv site so the same episode is not translated twice. They stay on your device. Recent word lookups are cached there too.</li>
+<li><strong>Saved phrases.</strong> Lines you save with the ⭐ button (English and French text, the translation, the show title, the time in the episode and the date) are kept only in the extension's storage on your device. They are never sent anywhere. You can delete them one by one or all at once, or export them to a CSV file, in the settings page.</li>
+<li><strong>ICI TOU.TV.</strong> On ici.tou.tv the extension reads the French subtitle track that the Tou.tv player has already loaded into the video, and shows it with the English and translated lines described above. If that track stays empty, it may download, once, the subtitle file (.vtt) listed in Tou.tv's own media information for that video. Subtitle text is handled exactly like on Crave.</li>
+<li><strong>Tou.tv diagnostic mode (optional, off by default).</strong> If you switch on “Tou.tv diagnostics” in the settings page, a small “DualSub diag” panel appears on ICI TOU.TV. When you press Start, it records on your device, for about 3 minutes of playback, technical details of how the Tou.tv player loads and shows its subtitles: video and subtitle-track information, the web addresses of subtitle and streaming-manifest files (with tokens removed), a short sample of subtitle text, and the page elements that display captions. It stops by itself and keeps the report only in the page until you copy it yourself with “Copy diagnostics”. Nothing is sent anywhere by the extension.</li>
+</ul>
+<h2>What the developer collects</h2>
+<p>Nothing. The developer runs no server for this extension and does not collect, receive, sell, or share any personal data, analytics, or usage data.</p>
+<h2>Free of charge and donations</h2>
+<p>All features of the extension are free. The settings page may show a “Buy me a coffee” link to the developer's Buy Me a Coffee page (<a href="https://buymeacoffee.com/raylab2027">https://buymeacoffee.com/raylab2027</a>). The link only opens that external website in a new tab; the extension sends no data to it. Any donation is handled entirely by Buy Me a Coffee under its own privacy policy and terms.</p>
+<h2>Your choices</h2>
+<p>You can turn the translated line off in the player panel, delete your Gemini key, email and saved phrases in the settings page, or remove the extension at any time, which deletes its stored settings.</p>
+<h2>Contact</h2>
+<p>ray.lab.2027@gmail.com</p>
+
+<hr>
+
+<h1 lang="fr">DualSub for Crave — Politique de confidentialité</h1>
+<div lang="fr">
+<p><em>Dernière mise à jour : 4 décembre 2026 · s'applique à la version 1.0.11 et suivantes</em></p>
+<p>DualSub for Crave est une extension de navigateur qui affiche ensemble les sous-titres anglais et français de Crave (et, sur ICI TOU.TV, les sous-titres français de Tou.tv avec une ligne anglaise traduite automatiquement) et ajoute une ligne de sous-titres traduite automatiquement. C'est un projet indépendant, <strong>non affilié à Crave, à Bell Média ni à CBC/Radio-Canada, ni approuvé par eux</strong>.</p>
+<h2>Données traitées</h2>
+<ul>
+<li><strong>Texte des sous-titres.</strong> Pour créer la ligne traduite (et pour compléter une ligne anglaise ou française lorsque le site n'en fournit pas — sur ICI TOU.TV, qui n'offre que des sous-titres français, la ligne anglaise est toujours traduite automatiquement), l'extension envoie le texte des sous-titres de la vidéo regardée au service de traduction utilisé :
+ <ul>
+ <li><strong>Google Traduction</strong> (point d'accès public gratuit, translate.googleapis.com) — utilisé par défaut sans clé Gemini;</li>
+ <li><strong>Microsoft Edge Traducteur</strong> (point d'accès public gratuit, edge.microsoft.com, exploité par Microsoft) — utilisé en secours si Google Traduction n'est pas disponible;</li>
+ <li><strong>MyMemory</strong> (api.mymemory.translated.net, exploité par Translated S.r.l.) — utilisé seulement en dernier secours si Google Traduction et Microsoft Edge Traducteur ne sont pas disponibles;</li>
+ <li><strong>Google Gemini</strong> (generativelanguage.googleapis.com) — utilisé seulement si vous entrez votre propre clé API Gemini.</li>
+ </ul>
+ Lorsque vous touchez un mot pour le traduire, ce mot (et, avec votre propre clé Gemini, la réplique qui le contient) est envoyé de la même façon. Seuls le texte des sous-titres et les langues source et cible sont envoyés. L'extension n'envoie ni les informations de votre compte Crave ou Tou.tv, ni votre historique de visionnement, ni aucun autre contenu de la page. Chaque service traite le texte selon sa propre politique de confidentialité et ses conditions. Avec l'offre gratuite de Gemini, Google peut utiliser le contenu soumis pour améliorer ses produits.</li>
+<li><strong>Vos réglages.</strong> Votre clé API Gemini (facultative), votre courriel pour MyMemory (facultatif; envoyé seulement à MyMemory pour augmenter sa limite quotidienne gratuite) et la langue choisie sont conservés localement dans le stockage de l'extension sur votre appareil. Les pages Web de Crave et de Tou.tv ne peuvent pas les lire.</li>
+<li><strong>Cache de traduction et réglages du lecteur.</strong> Les lignes traduites et les réglages du panneau du lecteur (position des lignes, taille du texte, décalages) sont conservés dans le stockage local de votre navigateur pour le site Crave ou Tou.tv afin de ne pas traduire deux fois le même épisode. Ils restent sur votre appareil. Les mots recherchés récemment y sont aussi mis en cache.</li>
+<li><strong>Répliques enregistrées.</strong> Les répliques enregistrées avec le bouton ⭐ (texte anglais et français, traduction, titre de l'émission, moment dans l'épisode et date) sont conservées seulement dans le stockage de l'extension sur votre appareil. Elles ne sont jamais envoyées ailleurs. Vous pouvez les supprimer une à une ou toutes à la fois, ou les exporter en fichier CSV, dans la page des réglages.</li>
+<li><strong>ICI TOU.TV.</strong> Sur ici.tou.tv, l'extension lit la piste de sous-titres français que le lecteur Tou.tv a déjà chargée dans la vidéo, et l'affiche avec les lignes anglaise et traduite décrites plus haut. Si cette piste reste vide, elle peut télécharger, une seule fois, le fichier de sous-titres (.vtt) indiqué dans les informations média de Tou.tv pour cette vidéo. Le texte des sous-titres est traité exactement comme sur Crave.</li>
+<li><strong>Mode diagnostic Tou.tv (facultatif, désactivé par défaut).</strong> Si vous activez « Diagnostic Tou.tv » dans la page des réglages, un petit panneau « Diagnostic DualSub » apparaît sur ICI TOU.TV. Quand vous appuyez sur Démarrer, il enregistre sur votre appareil, pendant environ 3 minutes de lecture, des détails techniques sur la façon dont le lecteur Tou.tv charge et affiche ses sous-titres : informations sur la vidéo et les pistes de sous-titres, adresses web des fichiers de sous-titres et des manifestes de diffusion (jetons retirés), un court extrait de sous-titres et les éléments de la page qui affichent les sous-titres. Il s'arrête tout seul et garde le rapport seulement dans la page, jusqu'à ce que vous le copiiez vous-même avec « Copier le diagnostic ». L'extension n'envoie rien.</li>
+</ul>
+<h2>Données recueillies par le développeur</h2>
+<p>Aucune. Le développeur n'exploite aucun serveur pour cette extension et ne recueille, ne reçoit, ne vend ni ne partage aucune donnée personnelle, analytique ou d'utilisation.</p>
+<h2>Gratuité et dons</h2>
+<p>Toutes les fonctions de l'extension sont gratuites. La page des réglages peut afficher un lien « Offrez-moi un café » vers la page Buy Me a Coffee du développeur (<a href="https://buymeacoffee.com/raylab2027">https://buymeacoffee.com/raylab2027</a>). Ce lien ouvre seulement ce site externe dans un nouvel onglet; l'extension ne lui envoie aucune donnée. Tout don est traité entièrement par Buy Me a Coffee selon sa propre politique de confidentialité et ses conditions.</p>
+<h2>Vos choix</h2>
+<p>Vous pouvez désactiver la ligne traduite dans le panneau du lecteur, supprimer votre clé Gemini, votre courriel et vos répliques enregistrées dans la page des réglages, ou désinstaller l'extension en tout temps, ce qui supprime ses réglages enregistrés.</p>
+<h2>Contact</h2>
+<p>ray.lab.2027@gmail.com</p>
+</div>
+</body></html>
